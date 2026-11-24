@@ -1,0 +1,6 @@
+[submodule "apps/auth/bento-event-logging"]
+	path = apps/auth/bento-event-logging
+	url = https://github.com/CBIIT/bento-event-logging.git
+[submodule "apps/files/bento-event-logging"]
+	path = apps/files/bento-event-logging
+	url = https://github.com/CBIIT/bento-event-logging.git
