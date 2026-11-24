@@ -4,3 +4,6 @@
 [submodule "apps/files/bento-event-logging"]
 	path = apps/files/bento-event-logging
 	url = https://github.com/CBIIT/bento-event-logging.git
+[submodule "apps/backend/src/main/java/gov/nih/nci/bento"]
+	path = apps/backend/src/main/java/gov/nih/nci/bento
+	url = https://github.com/CBIIT/bento-backend-core.git
