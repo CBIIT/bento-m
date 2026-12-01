@@ -19,8 +19,8 @@
 
 1. **Clone Bento Frontend Repository:**
    ```bash
-   git clone https://github.com/CBIIT/bento-frontend.git
-   cd bento-frontend
+   git clone --recurse-submodules https://github.com/CBIIT/bento-m.git
+   cd bento-m/apps/frontend
    ```
 
 2. **Install Node Modules:**

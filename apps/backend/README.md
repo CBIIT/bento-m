@@ -6,9 +6,9 @@ This is the user documentation for the Bento Backend.
 ## Introduction
 The Bento Backend Framework is a server-side backend written in Java to be used with Bento based applications. The Bento Backend is meant to be used in conjunction with the Bento Frontend Framework and a Neo4j database running the GraphQL plugin.
 
-The Bento Backend can be found in this Github Repository: [Bento Backend](https://github.com/CBIIT/bento-backend)
+The Bento Backend can be found in this Github Repository: [Bento](https://github.com/CBIIT/bento-m/tree/main/apps/backend)
 ## Pre-requisites
-*   Java 11 or newer installed on the server hosting the Bento Backend
+*   Java 17 or newer installed on the server hosting the Bento Backend
 *   The Neo4j database containing the Bento data has been initialized and is running
 
 ## Configuration
@@ -16,7 +16,7 @@ The following file will need to be edited to configure the Bento Backend Code to
 
 **````src/main/resources/application.properties````**
 
-1.  create this file by creating a copy of ````src/main/resources/application_example.properties```` and renaming it to use as a starting point.
+1.  create this file by creating a copy of ````src/main/resources/application_local.properties```` and renaming it to use as a starting point.
 2.  ````Line 2```` - change the value of ````neo4j.graphql.endpoint```` to the GraphQL endpoint running on the applications Neo4j database.
 3.  ````Line 4```` - change the value of  ````graphql.schema```` to the path of the GraphQL schema file that will be uploaded to the database. The file path should be relative to the ````main```` folder in the project.
 4.  ````Line 5```` - change the value of ````neo4j.authorization```` to the basic access authentication for your Neo4j database. (See the **Basic Access Authentication** section for instructions on how to generate this value).

@@ -70,13 +70,6 @@ NEO4J_PASSWORD=your-password
 cd apps/files
 cp config.env.example .env
 npm install
-```
-
-Add these to `.env`, then run `npm start`:
-
-```bash
-NEO4J_URI=bolt://localhost:7687
-NEO4J_USER=neo4j
-NEO4J_PASSWORD=your-password
+npm start
 ```
 
