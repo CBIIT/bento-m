@@ -8,7 +8,7 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "lint": "eslint src"
   },
-  "repository": "https://github.com/CBIIT/bento-frontend",
+  "repository": "https://github.com/CBIIT/bento-m",
   "publishConfig": {
     "access": "public"
   },
