@@ -40,10 +40,6 @@ jobs:
             apps/files/package-lock.json
             apps/event-logging/package-lock.json
 
-      - name: Install event-logging dependencies
-        working-directory: apps/event-logging
-        run: npm ci
-
       - name: Install dependencies
         run: npm ci
 

@@ -52,7 +52,6 @@ mvn spring-boot:run
 cd apps/auth
 cp .env-template .env
 npm install
-npm install --prefix ../event-logging
 ```
 
 Set these in `.env`, then run `npm start`:
@@ -69,7 +68,6 @@ NEO4J_PASSWORD=your-password
 cd apps/files
 cp config.env.example .env
 npm install
-npm install --prefix ../event-logging
 npm start
 ```
 

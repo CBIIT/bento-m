@@ -6,7 +6,8 @@
     "start": "node ./bin/www",
     "debug": "./node_modules/.bin/nodemon --inspect ./bin/www",
     "test": "jest",
-    "test:ci": "TZ=UTC CI=true jest --passWithNoTests --coverage --maxWorkers=2 --maxConcurrent=2"
+    "test:ci": "TZ=UTC CI=true jest --passWithNoTests --coverage --maxWorkers=2 --maxConcurrent=2",
+    "postinstall": "npm ci --prefix ../event-logging"
   },
   "dependencies": {
     "@aws-sdk/client-s3": "^3.67.0",
