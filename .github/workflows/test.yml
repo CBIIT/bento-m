@@ -7,12 +7,14 @@ on:
       - "*.*.*"
     paths:
       - "apps/files/**"
+      - "apps/event-logging/**"
       - ".github/workflows/test.yml"
   pull_request:
     branches:
       - "*"
     paths:
       - "apps/files/**"
+      - "apps/event-logging/**"
       - ".github/workflows/test.yml"
 
 permissions:
@@ -28,15 +30,19 @@ jobs:
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
-        with:
-          submodules: recursive
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
           node-version: "22.x"
           cache: npm
-          cache-dependency-path: apps/files/package-lock.json
+          cache-dependency-path: |
+            apps/files/package-lock.json
+            apps/event-logging/package-lock.json
+
+      - name: Install event-logging dependencies
+        working-directory: apps/event-logging
+        run: npm ci
 
       - name: Install dependencies
         run: npm ci
