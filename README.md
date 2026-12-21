@@ -2,12 +2,13 @@
 
 The Bento framework in one repository.
 
-| App      | Folder                         | Port | README                            |
-| -------- | ------------------------------ | ---- | --------------------------------- |
-| Frontend | [apps/frontend](apps/frontend) | 3010 | [README](apps/frontend/README.md) |
-| Backend  | [apps/backend](apps/backend)   | 8080 | [README](apps/backend/README.md)  |
-| Auth     | [apps/auth](apps/auth)         | 4010 | [README](apps/auth/README.md)     |
-| Files    | [apps/files](apps/files)       | 4000 | [README](apps/files/README.md)    |
+| App          | Folder                                 | Port | README                                |
+| ------------ | -------------------------------------- | ---- | ------------------------------------- |
+| Frontend     | [apps/frontend](apps/frontend)         | 3010 | [README](apps/frontend/README.md)     |
+| Backend      | [apps/backend](apps/backend)           | 8080 | [README](apps/backend/README.md)      |
+| Backend Core | [apps/backend-core](apps/backend-core) | -    | [README](apps/backend-core/README.md) |
+| Auth         | [apps/auth](apps/auth)                 | 4010 | [README](apps/auth/README.md)         |
+| Files        | [apps/files](apps/files)               | 4000 | [README](apps/files/README.md)        |
 
 ## Prerequisites
 
@@ -29,6 +30,8 @@ Already cloned without submodules:
 ```bash
 git submodule update --init
 ```
+
+The backend reaches `apps/backend-core` through a symlink.
 
 ## Running
 
