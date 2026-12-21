@@ -19,7 +19,7 @@
 
 1. **Clone Bento Frontend Repository:**
    ```bash
-   git clone --recurse-submodules https://github.com/CBIIT/bento-m.git
+   git clone https://github.com/CBIIT/bento-m.git
    cd bento-m/apps/frontend
    ```
 

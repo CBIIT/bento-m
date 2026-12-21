@@ -2,13 +2,14 @@
 
 The Bento framework in one repository.
 
-| App          | Folder                                 | Port | README                                |
-| ------------ | -------------------------------------- | ---- | ------------------------------------- |
-| Frontend     | [apps/frontend](apps/frontend)         | 3010 | [README](apps/frontend/README.md)     |
-| Backend      | [apps/backend](apps/backend)           | 8080 | [README](apps/backend/README.md)      |
-| Backend Core | [apps/backend-core](apps/backend-core) | -    | [README](apps/backend-core/README.md) |
-| Auth         | [apps/auth](apps/auth)                 | 4010 | [README](apps/auth/README.md)         |
-| Files        | [apps/files](apps/files)               | 4000 | [README](apps/files/README.md)        |
+| App           | Folder                                   | Port | README                                 |
+| ------------- | ---------------------------------------- | ---- | -------------------------------------- |
+| Frontend      | [apps/frontend](apps/frontend)           | 3010 | [README](apps/frontend/README.md)      |
+| Backend       | [apps/backend](apps/backend)             | 8080 | [README](apps/backend/README.md)       |
+| Backend Core  | [apps/backend-core](apps/backend-core)   | -    | [README](apps/backend-core/README.md)  |
+| Auth          | [apps/auth](apps/auth)                   | 4010 | [README](apps/auth/README.md)          |
+| Files         | [apps/files](apps/files)                 | 4000 | [README](apps/files/README.md)         |
+| Event Logging | [apps/event-logging](apps/event-logging) | -    | [README](apps/event-logging/README.md) |
 
 ## Prerequisites
 
@@ -21,17 +22,11 @@ The Bento framework in one repository.
 ## Setup
 
 ```bash
-git clone --recurse-submodules https://github.com/CBIIT/bento-m.git
+git clone https://github.com/CBIIT/bento-m.git
 cd bento-m
 ```
 
-Already cloned without submodules:
-
-```bash
-git submodule update --init
-```
-
-The backend reaches `apps/backend-core` through a symlink.
+The backend reaches `apps/backend-core` through a symlink. Auth and files reach `apps/event-logging` the same way.
 
 ## Running
 
@@ -57,6 +52,7 @@ mvn spring-boot:run
 cd apps/auth
 cp .env-template .env
 npm install
+npm install --prefix ../event-logging
 ```
 
 Set these in `.env`, then run `npm start`:
@@ -73,6 +69,7 @@ NEO4J_PASSWORD=your-password
 cd apps/files
 cp config.env.example .env
 npm install
+npm install --prefix ../event-logging
 npm start
 ```
 
